@@ -97,3 +97,41 @@ See [CONTRIBUTING](CONTRIBUTING.md) for CPU-only/offscreen tests. Real inference
 Original code, original demo and icon use [MIT](LICENSE). Vendored Brigand and Python dependencies retain their own licenses: [notices](THIRD_PARTY_NOTICES.md), [dependency/license audit](docs/DEPENDENCIES.md). Redistributing Qt binaries requires a separate compliance review.
 
 **0.2.0 is a Developer Preview**, not a stable commercial or security-certified release. See [release notes](docs/RELEASE_NOTES_0.2.0.md), [validation evidence and limits](docs/RELEASE_VALIDATION.md), and the conditional private-reporting route in [SECURITY.md](SECURITY.md). Published assets and hosted CI status are available through the repository Releases and Actions pages.
+
+## DosCoiDev ASCII Logo
+
+```text
+                                      ###################
+                                  ######                #####
+                                ####       #########        ####
+                              ###      ##################      ###
+                            ###      ######################      ###
+                           ##      #########################      ###
+                          ##       ##########################       ##
+                         ##       # ####    #######     ######       ##
+                        ##        ####   ##    ##   #     ## #       ###
+                        ##        # ##        ####       #####        ##
+                        #####      ##########################      #####
+                         #####     ##########################     #####
+                       ###       ##   ####################   #        ##
+                        ##     ####   ####################  #####     ##
+                        ###  ######## ## ############## ## ########  ##
+                         ## # #########  ##############  ## ######## ##
+                          ## #########   #           ##  #############
+                          # ##########  ################ ############
+                          ########   ###    ##    ##    ###  ########
+                          # ######  ####  # ##  # ## ## ##   ########
+                           #######   ###    ##    ##    ##   ########
+                                  ######    ##    ##    ######
+                                  ###########################
+                                   ######################## #
+                                   ###########    ###########
+
+            #########                  ########          #  ########
+            ##     ### ######  ###### ###       #######  #  ##     ## ###### #    #
+            ##     ##  ##   ## ###### ###       ##   ## ##  ##     ## ###### ##  ##
+            #########  ##   ##  #####  #######  ##   ## ##  ## ###### #####   ####
+             #######    #####  #####    #######  #####   #  #######    #####   ##
+
+                                     ######## ###  ########
+```
