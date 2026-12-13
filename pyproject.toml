@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "doscoi-translation-studio"
+version = "0.2.0"
+description = "Local-first translation workbench with deterministic QA and human approval"
+requires-python = ">=3.11,<3.16"
+dependencies = ["PySide6-Essentials==6.12.1", "shiboken6==6.12.1", "pypdf==7.3.0", "psutil==7.2.2", "PyYAML==6.0.4"]
+license = "MIT"
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+doscoi = "app.cli:main"
+doscoi-gui = "app.gui.main:main"
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+
+[tool.setuptools.package-data]
+"app.gui" = ["assets/*.svg", "assets/*.ico"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+

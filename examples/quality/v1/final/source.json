@@ -1,0 +1,210 @@
+[
+  {
+    "id": "final-dialogue-03",
+    "text": "Tell Mira that I will return after the rain stops."
+  },
+  {
+    "id": "final-dialogue-04",
+    "text": "Do you want the quiet room or the room beside the kitchen?"
+  },
+  {
+    "id": "final-dialogue-05",
+    "text": "We repaired your boat; the torn sail still needs replacing."
+  },
+  {
+    "id": "final-dialogue-06",
+    "text": "I did not sell the map. I lent it to the surveyor."
+  },
+  {
+    "id": "final-mission-03",
+    "text": "Do not start the pump until the mechanic opens the valve."
+  },
+  {
+    "id": "final-mission-04",
+    "text": "Recover the journal without disturbing the sleeping birds."
+  },
+  {
+    "id": "final-mission-05",
+    "text": "Escort the courier to the station and remain there for further instructions."
+  },
+  {
+    "id": "final-mission-06",
+    "text": "Mark the unsafe path, but leave the warning signs in place."
+  },
+  {
+    "id": "final-item-03",
+    "text": "A sealed vial of blue dye. Its label warns against mixing it with oil."
+  },
+  {
+    "id": "final-item-04",
+    "text": "The broken hinge can be recycled; it cannot be installed again."
+  },
+  {
+    "id": "final-item-05",
+    "text": "A ring engraved with a name that has almost worn away."
+  },
+  {
+    "id": "final-item-06",
+    "text": "Use the padded case to protect the lens during transport."
+  },
+  {
+    "id": "final-ui-03",
+    "text": "Discard unsaved changes?"
+  },
+  {
+    "id": "final-ui-04",
+    "text": "No matching records"
+  },
+  {
+    "id": "final-ui-05",
+    "text": "Show completed tasks"
+  },
+  {
+    "id": "final-ui-06",
+    "text": "Read-only preview"
+  },
+  {
+    "id": "final-technical-03",
+    "text": "If the indicator remains amber, check the cable rather than restarting the controller."
+  },
+  {
+    "id": "final-technical-04",
+    "text": "This setting affects new sessions only; active sessions retain their current limit."
+  },
+  {
+    "id": "final-technical-05",
+    "text": "A successful checksum confirms matching bytes, not the accuracy of the document."
+  },
+  {
+    "id": "final-technical-06",
+    "text": "Keep the vent clear so that warm air can leave the enclosure."
+  },
+  {
+    "id": "final-negation-03",
+    "text": "The council has not authorized the demolition."
+  },
+  {
+    "id": "final-negation-04",
+    "text": "Do not assume that a silent alarm means the room is empty."
+  },
+  {
+    "id": "final-negation-05",
+    "text": "Neither switch disables the emergency light."
+  },
+  {
+    "id": "final-negation-06",
+    "text": "You may borrow the tool, but you must not remove its label."
+  },
+  {
+    "id": "final-condition-03",
+    "text": "Access is denied when the count is < 4, including a count of zero."
+  },
+  {
+    "id": "final-condition-04",
+    "text": "Proceed only when the displayed value is != 0."
+  },
+  {
+    "id": "final-condition-05",
+    "text": "If either sensor fails, close both valves."
+  },
+  {
+    "id": "final-condition-06",
+    "text": "Do not release the latch until the green light turns off."
+  },
+  {
+    "id": "final-quantity-03",
+    "text": "The line is 8 meters long, not 8 centimeters."
+  },
+  {
+    "id": "final-quantity-04",
+    "text": "Add 2 liters of water for every 3 kilograms of powder."
+  },
+  {
+    "id": "final-quantity-05",
+    "text": "The relay consumes 4 watts while idle and 9 watts while transmitting."
+  },
+  {
+    "id": "final-quantity-06",
+    "text": "A single charge lasts 7 hours; two charges are stored separately."
+  },
+  {
+    "id": "final-context-03",
+    "text": "The crane lifted the engine while a bird watched from the roof."
+  },
+  {
+    "id": "final-context-04",
+    "text": "The technician replaced the damaged cell inside the battery."
+  },
+  {
+    "id": "final-context-05",
+    "text": "The guard examined the seal on the unopened storage chest."
+  },
+  {
+    "id": "final-context-06",
+    "text": "A seal rested beside the cold water while the boat drifted past."
+  },
+  {
+    "id": "final-long-03",
+    "text": "Before you reset the recorder, copy its log to a separate drive and verify that the copy can be opened. A completed transfer alone does not prove that the log is readable, and resetting the recorder will erase the only local copy."
+  },
+  {
+    "id": "final-long-04",
+    "text": "The merchant offered to carry the damaged instrument to the workshop, provided that someone else guarded the stall. The apprentice agreed to guard it but did not agree to pay for the repair or replace the instrument."
+  },
+  {
+    "id": "final-long-05",
+    "text": "When the beacon stops flashing, remain inside the shelter until the keeper announces that the path is safe. The absence of a flashing light may indicate a power failure rather than the end of the storm, so it must not be treated as permission to leave."
+  },
+  {
+    "id": "final-long-06",
+    "text": "The replacement valve fits the older housing, although its handle turns in the opposite direction. Attach the supplied direction label before restoring power, and ask another technician to confirm the label rather than relying on your memory of the original valve."
+  },
+  {
+    "id": "final-tags-03",
+    "text": "<color=blue>The beacon is active.</color>"
+  },
+  {
+    "id": "final-tags-04",
+    "text": "Read <b><i>all</i></b> instructions before continuing."
+  },
+  {
+    "id": "final-tags-05",
+    "text": "Line restored.\\nAwait the next signal."
+  },
+  {
+    "id": "final-tags-06",
+    "text": "Stage one complete.\nStage two is locked."
+  },
+  {
+    "id": "final-placeholders-03",
+    "text": "File %s could not be opened."
+  },
+  {
+    "id": "final-placeholders-04",
+    "text": "The next inspection begins at ${start_time}."
+  },
+  {
+    "id": "final-placeholders-05",
+    "text": "Return {{item}} to its owner, {owner_name}."
+  },
+  {
+    "id": "final-placeholders-06",
+    "text": "Player {player_id} has %d unread notices."
+  },
+  {
+    "id": "final-ambiguous_subject-03",
+    "text": "When the mechanic met the courier, the package was already open."
+  },
+  {
+    "id": "final-ambiguous_subject-04",
+    "text": "The teacher thanked the assistant because the lesson had finished on time."
+  },
+  {
+    "id": "final-ambiguous_subject-05",
+    "text": "Rin saw Toma near the gate after the warning had been posted."
+  },
+  {
+    "id": "final-ambiguous_subject-06",
+    "text": "The note says the owner will return, but it does not say when."
+  }
+]

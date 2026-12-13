@@ -1,0 +1,16 @@
+name: Bug report / 不具合
+description: Redacted synthetic reproduction only; sensitive reports follow SECURITY.md
+body:
+  - type: textarea
+    id: environment
+    attributes:
+      label: Version, OS, Python and backend (no credentials)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Minimal reproduction, expected and observed result
+      description: Use original/synthetic text. Remove private paths, tokens and documents.
+    validations:
+      required: true

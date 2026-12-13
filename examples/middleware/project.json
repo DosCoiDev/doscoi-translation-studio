@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "name": "Build your own translation pipeline",
+  "source_language": "English",
+  "target_language": "Japanese",
+  "inputs": [
+    "source.txt"
+  ],
+  "input_folder": "",
+  "output_folder": "private/3cd1d027e7d246c09bf3a1b60c7cd9e2/output",
+  "state_folder": "private/3cd1d027e7d246c09bf3a1b60c7cd9e2/state",
+  "format": "auto",
+  "adapter": "generic",
+  "style": "Clear and faithful",
+  "instructions": "",
+  "ui_language": "ja",
+  "glossary": {},
+  "project_id": "3cd1d027e7d246c09bf3a1b60c7cd9e2",
+  "terminology": {
+    "enabled": true,
+    "entries": [],
+    "collections": [
+      {
+        "name": "Navigation terms",
+        "priority": 10.0,
+        "enabled": true,
+        "entries": [
+          {
+            "category": "Mandatory",
+            "source": "beacon",
+            "target": "標識灯"
+          },
+          {
+            "category": "Preferred",
+            "source": "cells",
+            "target": "セル"
+          }
+        ]
+      },
+      {
+        "name": "Alternative terms (disabled)",
+        "priority": 10.0,
+        "enabled": false,
+        "entries": [
+          {
+            "category": "Mandatory",
+            "source": "beacon",
+            "target": "誘導灯"
+          }
+        ]
+      }
+    ]
+  },
+  "validation_enforced": true,
+  "benchmark": {
+    "engines": {},
+    "repeats": 3,
+    "profiles": {}
+  },
+  "engine": {
+    "backend": "Ollama",
+    "endpoint": "http://127.0.0.1:11434",
+    "model": "qwen3:8b",
+    "api_key_env": "DOSCOI_API_KEY",
+    "temperature": 0.1,
+    "top_p": 0.95,
+    "context_length": 16384,
+    "max_tokens": 2048,
+    "batch_size": 1,
+    "timeout": 180,
+    "retries": 0,
+    "concurrency": 1,
+    "system_prompt": "You are a professional translator. Preserve meaning and protected syntax.",
+    "user_template": "Translate from {source_language} to {target_language}. Style: {style}.\n{instructions}\n{packet}",
+    "structured_output": true,
+    "thinking": "disabled",
+    "model_revision": "",
+    "include_neighbors": false,
+    "protect_syntax": true,
+    "plamo": {
+      "mode": "native",
+      "form": "plain",
+      "model_path": "",
+      "model_sha256": "",
+      "runner": "",
+      "seed": 652410,
+      "repeat_penalty": 1.0
+    },
+    "input_cost_per_million": null,
+    "output_cost_per_million": null
+  },
+  "rag": {
+    "enabled": true,
+    "embedding_model": "local-hash-512",
+    "embedding_endpoint": "http://127.0.0.1:11434",
+    "chunk_size": 900,
+    "chunk_overlap": 120,
+    "top_k": 4,
+    "threshold": 0.05,
+    "documents": [
+      {
+        "path": "reference-A.md",
+        "enabled": true,
+        "priority": 1.0
+      },
+      {
+        "path": "reference-B.txt",
+        "enabled": false,
+        "priority": 1.0
+      }
+    ]
+  },
+  "validators": {
+    "enabled": [
+      "empty",
+      "placeholders",
+      "comparisons",
+      "source_syntax",
+      "tags",
+      "controls",
+      "escapes",
+      "numbers",
+      "unchanged",
+      "terminology"
+    ],
+    "max_chars": 0,
+    "min_chars": 0,
+    "max_lines": 0,
+    "preserve_newlines": false,
+    "forbidden": [],
+    "proper_names": [],
+    "variants": {},
+    "custom": [
+      {
+        "enabled": true,
+        "kind": "forbidden",
+        "value": "翻訳例",
+        "source_pattern": "",
+        "severity": "WARNING",
+        "message": "Check whether example text leaked into output",
+        "name": "No placeholder prose"
+      }
+    ],
+    "severities": {},
+    "number_mode": "digits",
+    "comparison_mode": "strict",
+    "tag_scope": false
+  },
+  "reviewer": {
+    "backend": "disabled",
+    "mode": "manual",
+    "max_repairs": 1,
+    "risk_threshold": 35,
+    "risk_history_source_hashes": [],
+    "protocol": "doscoi-review-v3",
+    "sample_rate": 0.1,
+    "engine": {
+      "backend": "Strata",
+      "endpoint": "http://127.0.0.1:8080/v1",
+      "model": "",
+      "api_key_env": "DOSCOI_API_KEY",
+      "model_revision": "",
+      "thinking": "disabled",
+      "temperature": 0.1,
+      "top_p": 0.95,
+      "context_length": 8192,
+      "max_tokens": 2048,
+      "batch_size": 1,
+      "timeout": 180,
+      "retries": 2,
+      "concurrency": 1,
+      "structured_output": true
+    },
+    "external_enabled": false,
+    "paid_enabled": false,
+    "full_review_enabled": false
+  },
+  "permissions": {
+    "external_enabled": false,
+    "paid_enabled": false
+  },
+  "engine_connections": {
+    "Ollama": {
+      "backend": "Ollama",
+      "endpoint": "http://127.0.0.1:11434",
+      "model": "qwen3:8b",
+      "api_key_env": "DOSCOI_API_KEY",
+      "temperature": 0.1,
+      "top_p": 0.95,
+      "context_length": 16384,
+      "max_tokens": 2048,
+      "batch_size": 1,
+      "timeout": 180,
+      "retries": 0,
+      "concurrency": 1,
+      "system_prompt": "You are a professional translator. Preserve meaning and protected syntax.",
+      "user_template": "Translate from {source_language} to {target_language}. Style: {style}.\n{instructions}\n{packet}",
+      "structured_output": true,
+      "thinking": "disabled",
+      "model_revision": "",
+      "include_neighbors": false,
+      "protect_syntax": true,
+      "plamo": {
+        "mode": "native",
+        "form": "plain",
+        "model_path": "",
+        "model_sha256": "",
+        "runner": "",
+        "seed": 652410,
+        "repeat_penalty": 1.0
+      },
+      "input_cost_per_million": null,
+      "output_cost_per_million": null
+    },
+    "PLaMo Dedicated Backend": {
+      "backend": "PLaMo Dedicated Backend",
+      "endpoint": "http://127.0.0.1:8081",
+      "model": "plamo-3-translate",
+      "api_key_env": "DOSCOI_API_KEY",
+      "temperature": 0.0,
+      "top_p": 0.95,
+      "context_length": 16384,
+      "max_tokens": 2048,
+      "batch_size": 1,
+      "timeout": 180,
+      "retries": 0,
+      "concurrency": 1,
+      "system_prompt": "You are a professional translator. Preserve meaning and protected syntax.",
+      "user_template": "Translate from {source_language} to {target_language}. Style: {style}.\n{instructions}\n{packet}",
+      "structured_output": true,
+      "thinking": "disabled",
+      "model_revision": "",
+      "include_neighbors": false,
+      "protect_syntax": true,
+      "plamo": {
+        "mode": "native",
+        "form": "plain",
+        "model_path": "",
+        "model_sha256": "",
+        "runner": "",
+        "seed": 652410,
+        "repeat_penalty": 1.0
+      },
+      "input_cost_per_million": "",
+      "output_cost_per_million": ""
+    }
+  }
+}

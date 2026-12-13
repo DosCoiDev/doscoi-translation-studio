@@ -1,0 +1,16 @@
+{
+  "version": "original-quality-v1",
+  "date": "2026-12-08",
+  "development_count": 26,
+  "final_count": 52,
+  "total": 78,
+  "author": "New original examples authored for this development task; no third-party dataset reused",
+  "independent_human_evaluation": false,
+  "policy": "Development and final sets separated. Reference translations/evaluation criteria never enter translation, RAG or reviewer packets. Freeze final set before model evaluation; do not tune prompts on final outputs.",
+  "files": {
+    "development\\evaluation-only-references.json": "cce639924691f9046f5f1fa84f30178f570cf4d0fc5ac01570e213ef77c5ceba",
+    "development\\source.json": "e04bb1c4fac5335ed016215a03141f298fed3c3f940e5d4b17dcb1076b4cda69",
+    "final\\evaluation-only-references.json": "3ab3f51745d42e4aec4faf6336810ffcc8f735920cae7a4b2a307dc254e3965b",
+    "final\\source.json": "efe24a84d66cc7c13f82a0e14ad0cfd7536ec2ba6dcf5d69c894a5d6bd4e8151"
+  }
+}

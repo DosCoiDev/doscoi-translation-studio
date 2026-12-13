@@ -1,0 +1,10 @@
+{
+  "note": "Fill a source-bound template exported by your project before importing. IDs bind to that project/source path; this example is not an import file.",
+  "translations": [
+    "標識灯を稼働させておく。",
+    "5分以内にセルを3個届けよ。",
+    "<b>注意</b>: {room}に入るな。",
+    "充電量が >= 20 の場合のみ立ち入りを許可する。",
+    "接続が切れた。\\n次の信号を待て。"
+  ]
+}

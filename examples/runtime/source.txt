@@ -1,0 +1,3 @@
+The relay station opens at 9.
+Keep {callsign} visible on the console.
+Deliver 3 spare cells to the beacon.

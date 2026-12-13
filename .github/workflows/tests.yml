@@ -1,0 +1,24 @@
+name: CPU contracts and Qt tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    env:
+      QT_QPA_PLATFORM: offscreen
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned Python libraries
+        run: |
+          python -m pip --isolated install --only-binary=:all: --index-url https://pypi.org/simple -r requirements-bootstrap.txt
+          python -m pip --isolated install --only-binary=:all: --index-url https://pypi.org/simple -r requirements-dev.txt
+      - name: Synthetic contracts and regressions (no inference)
+        run: python -m pytest -q -ra --junitxml=test-results.xml
+      - name: Original offline demo
+        run: python examples/demo/offline_smoke.py --output private/ci-demo

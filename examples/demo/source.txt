@@ -1,0 +1,3 @@
+Welcome to the relay station, {name}.
+Deliver 3 power cells to the beacon.
+Keep the hatch closed until 9.

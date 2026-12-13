@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "pipeline_profile": true,
+  "name": "Original Relay Example",
+  "shareable": false,
+  "engine": {
+    "backend": "Ollama",
+    "endpoint": "http://127.0.0.1:11434",
+    "model": "",
+    "api_key_env": "DOSCOI_API_KEY",
+    "temperature": 0.1,
+    "top_p": 0.95,
+    "context_length": 8192,
+    "max_tokens": 2048,
+    "batch_size": 1,
+    "timeout": 180,
+    "retries": 2,
+    "concurrency": 1,
+    "system_prompt": "You are a professional translator. Preserve meaning and protected syntax.",
+    "user_template": "Translate from {source_language} to {target_language}. Style: {style}.\n{instructions}\n{packet}",
+    "structured_output": true,
+    "thinking": "disabled",
+    "model_revision": "",
+    "include_neighbors": false,
+    "protect_syntax": true,
+    "runtime": {
+      "mode": "external",
+      "kind": "llama.cpp",
+      "executable": "",
+      "model_file": "",
+      "host": "127.0.0.1",
+      "port": 8081,
+      "alias": "",
+      "context_size": 16384,
+      "gpu_layers": 999,
+      "parallel": 1,
+      "threads": 0,
+      "batch_size": 512,
+      "flash_attention": "auto",
+      "jinja": true,
+      "prefill_assistant": true,
+      "chat_template": "",
+      "extra_args": [],
+      "startup_timeout": 180,
+      "stop_timeout": 10,
+      "exit_policy": "ask",
+      "allow_unverified_models": true
+    },
+    "plamo": {
+      "mode": "native",
+      "form": "plain",
+      "model_path": "",
+      "model_sha256": "",
+      "runner": "",
+      "seed": 652410,
+      "repeat_penalty": 1.0
+    },
+    "input_cost_per_million": null,
+    "output_cost_per_million": null
+  },
+  "rag": {
+    "enabled": true,
+    "embedding_model": "local-hash-512",
+    "embedding_endpoint": "http://127.0.0.1:11434",
+    "chunk_size": 900,
+    "chunk_overlap": 120,
+    "top_k": 4,
+    "threshold": -1,
+    "documents": [
+      {
+        "path": "reference.md",
+        "enabled": true,
+        "priority": 1
+      }
+    ]
+  },
+  "glossary": {},
+  "terminology": {
+    "enabled": true,
+    "entries": [
+      {
+        "source": "beacon",
+        "target": "標識灯",
+        "category": "Mandatory",
+        "enabled": true
+      },
+      {
+        "source": "power cells",
+        "target": "電源セル",
+        "category": "Mandatory",
+        "enabled": true
+      }
+    ]
+  },
+  "validators": {
+    "enabled": [
+      "empty",
+      "placeholders",
+      "tags",
+      "controls",
+      "escapes",
+      "numbers",
+      "comparisons",
+      "unchanged",
+      "terminology",
+      "source_syntax"
+    ],
+    "max_chars": 0,
+    "min_chars": 0,
+    "max_lines": 0,
+    "preserve_newlines": false,
+    "forbidden": [],
+    "proper_names": [],
+    "variants": {},
+    "custom": [
+      {
+        "kind": "source_target",
+        "source_pattern": "\\b3\\b",
+        "value": "3",
+        "severity": "ERROR",
+        "name": "Keep delivery count",
+        "enabled": true
+      }
+    ],
+    "severities": {},
+    "number_mode": "digits",
+    "comparison_mode": "strict",
+    "tag_scope": false
+  },
+  "reviewer": {
+    "backend": "disabled",
+    "mode": "violations",
+    "max_repairs": 1,
+    "risk_threshold": 35,
+    "protocol": "doscoi-review-v3",
+    "sample_rate": 0.1,
+    "engine": {},
+    "external_enabled": false,
+    "paid_enabled": false,
+    "full_review_enabled": false
+  },
+  "validation_enforced": true,
+  "output_policy": {
+    "default_mode": "validated"
+  },
+  "style": "Clear and faithful",
+  "instructions": ""
+}

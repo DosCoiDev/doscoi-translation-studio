@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "glossary": {},
+  "terminology": {
+    "enabled": true,
+    "entries": [],
+    "collections": [
+      {
+        "name": "Navigation terms",
+        "enabled": true,
+        "priority": 10,
+        "entries": [
+          {
+            "source": "beacon",
+            "target": "標識灯",
+            "category": "Mandatory"
+          },
+          {
+            "source": "cells",
+            "target": "セル",
+            "category": "Preferred"
+          }
+        ]
+      },
+      {
+        "name": "Alternative terms (disabled)",
+        "enabled": false,
+        "priority": 10,
+        "entries": [
+          {
+            "source": "beacon",
+            "target": "誘導灯",
+            "category": "Mandatory"
+          }
+        ]
+      }
+    ]
+  }
+}

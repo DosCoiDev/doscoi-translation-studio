@@ -1,0 +1,4 @@
+# Preserve audited source bytes identically in Git and release ZIPs.
+* -text
+*.png binary
+*.ico binary

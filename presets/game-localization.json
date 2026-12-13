@@ -1,0 +1,22 @@
+{
+  "enabled": [
+    "empty",
+    "placeholders",
+    "tags",
+    "controls",
+    "escapes",
+    "numbers",
+    "unchanged",
+    "length",
+    "lines",
+    "terminology"
+  ],
+  "max_chars": 120,
+  "min_chars": 0,
+  "max_lines": 6,
+  "preserve_newlines": true,
+  "forbidden": [],
+  "proper_names": [],
+  "variants": {},
+  "custom": []
+}

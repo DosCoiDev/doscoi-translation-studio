@@ -1,0 +1,5 @@
+Keep the beacon active.
+Deliver 3 cells within 5 minutes.
+<b>NOTICE</b>: Do not enter {room}.
+Access is permitted only if charge is >= 20.
+Link lost.\nAwait the next signal.

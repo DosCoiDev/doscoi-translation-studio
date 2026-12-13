@@ -1,0 +1,2 @@
+# Minimum audited bootstrap line; selected for the 0.1.7 security fixes, not a bulk upgrade.
+pip==26.2.2

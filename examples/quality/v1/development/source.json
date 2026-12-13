@@ -1,0 +1,106 @@
+[
+  {
+    "id": "development-dialogue-01",
+    "text": "You kept the old key? I thought we had lost it."
+  },
+  {
+    "id": "development-dialogue-02",
+    "text": "I can guide you to the bridge, but I cannot cross it with you."
+  },
+  {
+    "id": "development-mission-01",
+    "text": "Carry the lantern to the western tower before sunset."
+  },
+  {
+    "id": "development-mission-02",
+    "text": "Inspect both gates, then report to the watchkeeper."
+  },
+  {
+    "id": "development-item-01",
+    "text": "A brass compass that points toward the nearest working beacon."
+  },
+  {
+    "id": "development-item-02",
+    "text": "This wool cloak slows heat loss but offers no protection from sparks."
+  },
+  {
+    "id": "development-ui-01",
+    "text": "Save changes and close"
+  },
+  {
+    "id": "development-ui-02",
+    "text": "Connection lost; retrying"
+  },
+  {
+    "id": "development-technical-01",
+    "text": "Disconnect the power cable before removing the rear panel."
+  },
+  {
+    "id": "development-technical-02",
+    "text": "The backup process copies files without deleting the originals."
+  },
+  {
+    "id": "development-negation-01",
+    "text": "The lock is not broken; the key is bent."
+  },
+  {
+    "id": "development-negation-02",
+    "text": "Nobody is required to leave before the inspection ends."
+  },
+  {
+    "id": "development-condition-01",
+    "text": "Open the hatch only if pressure is <= 12."
+  },
+  {
+    "id": "development-condition-02",
+    "text": "The voucher remains valid unless the date has been changed."
+  },
+  {
+    "id": "development-quantity-01",
+    "text": "Wait 3 seconds, then stir for 5 minutes."
+  },
+  {
+    "id": "development-quantity-02",
+    "text": "Deliver 6 boxes in 20 minutes."
+  },
+  {
+    "id": "development-context-01",
+    "text": "The river bank collapsed after the flood."
+  },
+  {
+    "id": "development-context-02",
+    "text": "The bank rejected the request to extend the loan."
+  },
+  {
+    "id": "development-long-01",
+    "text": "The northern lift is available for light cargo, but passengers must continue to use the stairs until the damaged railing has been replaced. This restriction remains in effect even when the operator is present."
+  },
+  {
+    "id": "development-long-02",
+    "text": "After the last train leaves, the stationkeeper checks the waiting room, locks the side entrance, and leaves a lantern beside the main door so that late travelers can find the notice board without entering the building."
+  },
+  {
+    "id": "development-tags-01",
+    "text": "<b>Notice</b>: Keep the lid closed."
+  },
+  {
+    "id": "development-tags-02",
+    "text": "<i>Optional</i>: Examine the empty shelf."
+  },
+  {
+    "id": "development-placeholders-01",
+    "text": "Welcome back, {traveler}."
+  },
+  {
+    "id": "development-placeholders-02",
+    "text": "Send {count} parcels to {destination}."
+  },
+  {
+    "id": "development-ambiguous_subject-01",
+    "text": "After Neri spoke to Sol, they left the workshop."
+  },
+  {
+    "id": "development-ambiguous_subject-02",
+    "text": "The clerk told the captain that the visitor had lost their key."
+  }
+]

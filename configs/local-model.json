@@ -1,0 +1,6 @@
+{
+  "backend": "Strata",
+  "endpoint": "http://127.0.0.1:8080/v1",
+  "model": "SELECT_EXPLICITLY",
+  "api_key_env": "DOSCOI_API_KEY"
+}

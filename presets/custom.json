@@ -1,0 +1,30 @@
+{
+  "enabled": [
+    "empty",
+    "placeholders",
+    "tags",
+    "controls",
+    "escapes",
+    "numbers",
+    "unchanged",
+    "length",
+    "lines",
+    "terminology"
+  ],
+  "max_chars": 0,
+  "min_chars": 0,
+  "max_lines": 0,
+  "preserve_newlines": false,
+  "forbidden": [],
+  "proper_names": [],
+  "variants": {},
+  "custom": [
+    {
+      "enabled": true,
+      "kind": "forbidden",
+      "value": "TODO",
+      "severity": "WARNING",
+      "message": "Remove the TODO marker before delivery"
+    }
+  ]
+}

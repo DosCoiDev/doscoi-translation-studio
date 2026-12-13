@@ -1,0 +1,314 @@
+[
+  {
+    "id": "development-dialogue-01",
+    "category": "dialogue",
+    "source_sha256": "ba3db7e46bb57b529603fe36e0823e22ce6e9ea46a9119ae5172d92048c4ed06",
+    "reference_translation": "古い鍵を持っていたの？なくしたと思っていた。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-dialogue-02",
+    "category": "dialogue",
+    "source_sha256": "a329598af30734c4e313c7a2f856bd2b068d77736284239ff7b3cb577d16dde5",
+    "reference_translation": "橋までは案内できるが、一緒には渡れない。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-mission-01",
+    "category": "mission",
+    "source_sha256": "ee02eb20a5558cd330e7300a8f52c10900819c32c60d4c8be81cbca050503946",
+    "reference_translation": "日没までにランタンを西の塔へ運べ。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-mission-02",
+    "category": "mission",
+    "source_sha256": "ed0f039acf595c59143ec6ba9a5dfa86a4f656f7ae22e6ec1aec5000f5612dd7",
+    "reference_translation": "両方の門を調べてから見張り番に報告せよ。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-item-01",
+    "category": "item",
+    "source_sha256": "ae2f43f0bcd49079ce7c2c1d1414b9162fc90a8533339c931c2883faf1bc178b",
+    "reference_translation": "最も近い稼働中の標識灯を指す真鍮の羅針盤。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-item-02",
+    "category": "item",
+    "source_sha256": "0405dc9f5dd2e202268f6ebcd0e243327af40dc5374b191d0735dd599d8c5365",
+    "reference_translation": "この毛織りの外套は熱が逃げるのを遅らせるが、火花からは身を守れない。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-ui-01",
+    "category": "ui",
+    "source_sha256": "c5eae6b71e9f249ffa5c671be394e766ac78e41d90c19eaab0ac8a2d3e171240",
+    "reference_translation": "変更を保存して閉じる",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-ui-02",
+    "category": "ui",
+    "source_sha256": "095a3b3ee9c28815cd3174b70b95dbb16fd0f13d23aaea65b13914915489bbdc",
+    "reference_translation": "接続が切断されました。再試行中",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-technical-01",
+    "category": "technical",
+    "source_sha256": "a554702ac62a202090b3d6def814e798098f16fbc0b4300ac3b5830a15e703ff",
+    "reference_translation": "背面パネルを取り外す前に電源ケーブルを抜いてください。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-technical-02",
+    "category": "technical",
+    "source_sha256": "d73522d985d28b2377a0e5198052a474c0e56cd32331dcb12500a5d169ef4276",
+    "reference_translation": "バックアップ処理は元のファイルを削除せずにコピーします。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-negation-01",
+    "category": "negation",
+    "source_sha256": "cfe4b82ab97fa0a6f36b093d7293fccc0654f9ec1e464e9f0ad6283dd8fc020b",
+    "reference_translation": "錠は壊れていない。鍵が曲がっている。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-negation-02",
+    "category": "negation",
+    "source_sha256": "8902d32c13d730ad89990e7a9fad8dc4f8102a5ccbdd10531f7163d4326e8553",
+    "reference_translation": "検査が終わる前に退出しなければならない人はいない。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-condition-01",
+    "category": "condition",
+    "source_sha256": "0888f17dde3a72c590ad1d6f79c280b5dc99c22ef2fc3f146cf58db35135c398",
+    "reference_translation": "圧力が <= 12 の場合に限りハッチを開けよ。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-condition-02",
+    "category": "condition",
+    "source_sha256": "eb244e1780a5b23119d65a4a1d27209f6ec00448a92820407b2c8ad591f1ca72",
+    "reference_translation": "日付が変更されていない限り、この引換券は有効だ。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-quantity-01",
+    "category": "quantity",
+    "source_sha256": "0a670caa1cf5353aa2f339b86d35a966d3df6f828e3f7cc1d1c6a8b58f4fb6b4",
+    "reference_translation": "3秒待ってから、5分間かき混ぜる。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-quantity-02",
+    "category": "quantity",
+    "source_sha256": "d7f19bf3e711c7ea7a77c81ce4328656439b65c56040f7fb44e014ea1ff2dfd2",
+    "reference_translation": "20分以内に6箱届けよ。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-context-01",
+    "category": "context",
+    "source_sha256": "adcd4512b195028f97953835f91cc7a83346a3c7396c03fd1919476662d95aa9",
+    "reference_translation": "洪水の後、川岸が崩れた。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-context-02",
+    "category": "context",
+    "source_sha256": "e0041fe7a7da8459b87081cd1925912e49d40941b1918b8c7735bfd99ed290d8",
+    "reference_translation": "銀行は融資延長の申請を拒否した。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-long-01",
+    "category": "long",
+    "source_sha256": "65773bae55df639915200f6d84ff86b25e208017b61d8ed4b1141fe578ef38ee",
+    "reference_translation": "北側の昇降機は軽い荷物に使用できるが、損傷した手すりの交換が終わるまで乗客は階段を使わなければならない。運転係がいても、この制限は有効である。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-long-02",
+    "category": "long",
+    "source_sha256": "80cdaa158ed4c4d7e566dc62510651672d9b7122df0d531c9d1d93ce96212517",
+    "reference_translation": "最終列車が出ると、駅員は待合室を確認し、脇の入口を施錠し、遅れて来た旅人が建物に入らず掲示板を見つけられるよう正面の扉のそばにランタンを置く。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-tags-01",
+    "category": "tags",
+    "source_sha256": "94d0684c0066f03027f561c358cabba29ee6f0a1ff86ef9a4917acb9c59a2169",
+    "reference_translation": "<b>注意</b>：蓋は閉めたままにすること。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-tags-02",
+    "category": "tags",
+    "source_sha256": "15ef65f0b34891cc8fea0ba7e431e4aeee7004fef432744adb197b7c9b133e9b",
+    "reference_translation": "<i>任意</i>：空の棚を調べる。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-placeholders-01",
+    "category": "placeholders",
+    "source_sha256": "b12502d610337e13f1dfe9993982c4c7dc06c9716f5a90c3136e9a2737cf8162",
+    "reference_translation": "お帰りなさい、{traveler}。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-placeholders-02",
+    "category": "placeholders",
+    "source_sha256": "bb283b9dba30f862ed1d360f106469783ed40cf02108c051e371d60c82baa8cc",
+    "reference_translation": "{count}個の小包を{destination}へ送る。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-ambiguous_subject-01",
+    "category": "ambiguous_subject",
+    "source_sha256": "fafda943f81e56a8169a959b78810dad81d20e3158a3564471c7fcff691cd8b4",
+    "reference_translation": "ネリがソルに話しかけた後、工房を出た。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  },
+  {
+    "id": "development-ambiguous_subject-02",
+    "category": "ambiguous_subject",
+    "source_sha256": "d810fb50853ca3e38bbc4ab60d54eea8c915ec36e0ab549a6969b8054e504c2c",
+    "reference_translation": "事務員は船長に、訪問者が鍵をなくしたと伝えた。",
+    "criteria": [
+      "Preserve agency, negation, modality, conditions, quantities, units, temporal qualifiers and all clauses.",
+      "Preserve exact structural syntax and ambiguity; do not invent a missing actor, motive or event.",
+      "Accept faithful alternatives; exact reference-string matching is not a semantic score."
+    ],
+    "reference_author": "New Codex-authored original example; independent human review not performed"
+  }
+]

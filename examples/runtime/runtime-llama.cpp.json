@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "runtime_profile": true,
+  "name": "llama.cpp",
+  "shareable": true,
+  "runtime": {
+    "mode": "studio_managed",
+    "kind": "llama.cpp",
+    "executable": "",
+    "model_file": "",
+    "host": "127.0.0.1",
+    "port": 8081,
+    "alias": "",
+    "context_size": 16384,
+    "gpu_layers": 999,
+    "parallel": 1,
+    "threads": 0,
+    "batch_size": 512,
+    "flash_attention": "auto",
+    "jinja": true,
+    "prefill_assistant": true,
+    "chat_template": "",
+    "extra_args": [],
+    "startup_timeout": 180,
+    "stop_timeout": 10,
+    "exit_policy": "ask",
+    "allow_unverified_models": true
+  }
+}
